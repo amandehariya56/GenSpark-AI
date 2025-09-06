@@ -1,0 +1,7 @@
+# Node modules (backend + frontend)
+chatbot/node_modules/
+chatbot-frontend/node_modules/
+
+# Environment files
+chatbot/.env
+chatbot-frontend/.env
